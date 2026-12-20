@@ -1,0 +1,10 @@
+# Giữ nguyên từng byte của dữ liệu để mã SHA-256 trong docs/dataset_manifest.md luôn khớp
+data/** -text
+results/** -text
+*.parquet binary
+*.pt binary
+*.npz binary
+*.png binary
+*.docx binary
+*.pptx binary
+*.zip binary

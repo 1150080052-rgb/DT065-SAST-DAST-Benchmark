@@ -1,0 +1,7 @@
+data {'n': 2740, 'pos': 1415, 'neg': 1325, 'tok_median': 299, 'tok_p95': 563, 'tok_max': 857, 'dup_groups': 4, 'dup_samples': 8, 'dup_conflict_groups': 0}
+E4 0 LR 0.9947 shuffled CNN 0.6547
+E4 1 LR 0.9912 shuffled CNN 0.6634
+E4 2 LR 0.9876 shuffled CNN 0.6597
+E4 3 LR 0.984 shuffled CNN 0.6749
+E4 4 LR 0.9876 shuffled CNN 0.6598
+done

@@ -1,0 +1,8 @@
+﻿model,threshold,TP,FP,FN,TN,Precision,Recall,F1,Specificity,FPR
+"Semgrep baseline (any finding), tap test",-,259,106,24,159,0.7096,0.9152,0.7994,0.6,0.4
+RF dac trung theo bai | nguong 0.30 (theo bai),0.3,259,104,24,161,0.7135,0.9152,0.8019,0.6075,0.3925
+RF dac trung theo bai | nguong max F1 tren train-CV,0.32,259,104,24,161,0.7135,0.9152,0.8019,0.6075,0.3925
+RF dac trung theo bai | nguong Recall>=0.90 tren train-CV,0.28,259,104,24,161,0.7135,0.9152,0.8019,0.6075,0.3925
+RF + semgrep_cwe_match | nguong 0.30 (theo bai),0.3,259,104,24,161,0.7135,0.9152,0.8019,0.6075,0.3925
+RF + semgrep_cwe_match | nguong max F1 tren train-CV,0.32,259,102,24,163,0.7175,0.9152,0.8043,0.6151,0.3849
+RF + semgrep_cwe_match | nguong Recall>=0.90 tren train-CV,0.28,259,104,24,161,0.7135,0.9152,0.8019,0.6075,0.3925

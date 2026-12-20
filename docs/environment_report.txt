@@ -1,0 +1,17 @@
+﻿DT065 - ENVIRONMENT REPORT
+Generated: 2026-10-12 14:56:00
+OS: Microsoft Windows NT 10.0.26200.0
+
+=== System Python ===
+Python 3.14.2
+
+=== Project venv Python ===
+Python 3.10.11
+
+=== Semgrep ===
+1.180.0
+
+=== Java ===
+
+=== OWASP ZAP ===
+Version used in pilot: 2.17.0

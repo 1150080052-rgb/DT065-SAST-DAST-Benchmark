@@ -1,0 +1,8 @@
+﻿Thành phần,Giá trị
+Bộ tối ưu,"AdamW, tốc độ học 0,002, suy giảm trọng số 0,0001"
+Số vòng,Tối đa 12; dừng khi AUPRC trên Validation không tăng sau 4 vòng; giữ trọng số tốt nhất
+Kích thước lô,64; riêng MegaVul-Java 128
+"Cắt gradient, Dropout","Chuẩn tối đa 2,0; Dropout 0,2–0,3 tùy tầng"
+Độ dài chuỗi,"560 (OWASP), 256 (MegaVul-Java), 512 (Juliet)"
+Word2Vec,"Skip-gram, 64 chiều, cửa sổ 5, bỏ token xuất hiện dưới 2 lần, 8 vòng, chỉ học trên Train"
+Seed,"42, 102, 202, 302, 402 (đánh số 0 đến 4 trong báo cáo)"

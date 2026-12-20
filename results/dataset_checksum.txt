@@ -1,0 +1,5 @@
+﻿Dataset: OWASP Benchmark Java 1.2
+File: expectedresults-1.2.csv
+Algorithm: SHA-256
+Hash: F0311C850DEA7F15125113F7CFDBD7AD612D7F5951C7331584F6981B6AE2D630
+Verified on: 2026-10-12

@@ -1,0 +1,17 @@
+data {'n': 2740, 'pos': 1415, 'neg': 1325, 'tok_median': 299, 'tok_p95': 563, 'tok_max': 857, 'dup_groups': 4, 'dup_samples': 8, 'dup_conflict_groups': 0}
+E5R 2 BGRU 0 0.8674 199.8
+E5R 2 BGRU 1 0.9117 208.1
+E5R 2 BGRU 2 0.9352 209.9
+E5R 2 BGRU 3 0.8417 194.8
+E5R 2 BGRU 4 0.8794 206.8
+E5R 2 CNN 0 0.9064 22.4
+E5R 2 CNN 1 0.8993 25.4
+E5R 2 CNN 2 0.9049 25.5
+E5R 2 CNN 3 0.8852 25.0
+E5R 2 CNN 4 0.9029 24.8
+E5R 2 LogReg bag-of-token 0 0.8932 0
+E5R 2 LogReg bag-of-token 1 0.9014 0
+E5R 2 LogReg bag-of-token 2 0.8881 0
+E5R 2 LogReg bag-of-token 3 0.8734 0
+E5R 2 LogReg bag-of-token 4 0.8889 0
+done

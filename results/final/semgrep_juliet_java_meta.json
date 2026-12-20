@@ -1,0 +1,8 @@
+{
+  "dataset": "juliet_java",
+  "config": "p/java",
+  "n_samples": 4751,
+  "total_findings": 1800,
+  "flagged_samples": 1308,
+  "scan_time_s": 312.2
+}

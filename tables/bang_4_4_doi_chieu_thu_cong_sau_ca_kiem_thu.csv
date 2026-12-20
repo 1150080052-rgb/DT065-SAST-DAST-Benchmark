@@ -1,0 +1,7 @@
+﻿Ca,Cảnh báo,Nhãn,Nhận xét sau khi đọc mã
+00051,"Semgrep, chèn lệnh (CWE-78)",An toàn,Tham số vẫn được nối vào lệnh; chưa xác minh được khả năng khai thác
+00063,"Semgrep, đường dẫn tệp (CWE-22)",An toàn,"Cảnh báo giả: (7 * 18) + 106 > 200 luôn đúng, tên tệp là chuỗi cố định"
+00064,"Semgrep, đường dẫn tệp (CWE-22)",An toàn,Cảnh báo giả: điều kiện hằng khiến tên tệp không đổi
+00090,"Semgrep, chèn lệnh (CWE-78)",An toàn,Cảnh báo giả: (7 * 42) − 86 > 200 luôn đúng
+00097,"Semgrep, XSS (CWE-79)",An toàn,Ca thuộc nhóm CWE-501; dữ liệu đã được mã hóa HTML nên cảnh báo nhiều khả năng sai
+00736,"ZAP, cookie thiếu cờ Secure (CWE-614)",Có lỗi,Cảnh báo đúng: mã gọi cookie.setSecure(false)

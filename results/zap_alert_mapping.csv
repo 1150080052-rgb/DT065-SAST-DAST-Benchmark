@@ -1,0 +1,21 @@
+﻿"AlertID","Alert","URL","TestName","Category","ExpectedVuln","ExpectedCWE"
+"0","PII Disclosure","POST https://localhost:8443/benchmark/weakrand-02/BenchmarkTest01201","BenchmarkTest01201","weakrand","false","330"
+"2","CSP: script-src unsafe-eval","GET https://localhost:8443/benchmark/securecookie-Index.html","",,,
+"3","CSP: script-src unsafe-inline","GET https://localhost:8443/benchmark/","",,,
+"4","Content Security Policy (CSP) Header Not Set","GET https://localhost:8443/robots.txt","",,,
+"5","Sub Resource Integrity Attribute Missing","GET https://localhost:8443/benchmark/","",,,
+"6","Vulnerable JS Library","GET https://localhost:8443/benchmark/js/jquery.min.js","",,,
+"1","Absence of Anti-CSRF Tokens","GET https://localhost:8443/benchmark/xpathi-00/BenchmarkTest00207.html?BenchmarkTest00207=SafeText","BenchmarkTest00207","xpathi","true","643"
+"9","In Page Banner Information Leak","GET https://localhost:8443/sitemap.xml","",,,
+"11","Strict-Transport-Security Header Not Set","GET https://localhost:8443/robots.txt","",,,
+"7","Application Error Disclosure","POST https://localhost:8443/benchmark/securecookie-00/BenchmarkTest00169","BenchmarkTest00169","securecookie","true","614"
+"8","Cookie Without Secure Flag","POST https://localhost:8443/benchmark/securecookie-00/BenchmarkTest00736","BenchmarkTest00736","securecookie","true","614"
+"10","Information Disclosure - Debug Error Messages","POST https://localhost:8443/benchmark/securecookie-00/BenchmarkTest00169","BenchmarkTest00169","securecookie","true","614"
+"12","Timestamp Disclosure - Unix","POST https://localhost:8443/benchmark/weakrand-00/BenchmarkTest00187","BenchmarkTest00187","weakrand","false","330"
+"15","Information Disclosure - Sensitive Information in URL","GET https://localhost:8443/benchmark/xpathi-00/BenchmarkTest00852?BenchmarkTest00852=2222&amp;password=ZAP&amp;username=ZAP","BenchmarkTest00852","xpathi","false","643"
+"16","Information Disclosure - Suspicious Comments","GET https://localhost:8443/benchmark/js/testsuiteutils.js","",,,
+"17","Modern Web Application","GET https://localhost:8443/benchmark/xpathi-00/BenchmarkTest00442.html?BenchmarkTest00442=SafeText","BenchmarkTest00442","xpathi","true","643"
+"18","Session Management Response Identified","GET https://localhost:8443/benchmark/crypto-00/BenchmarkTest00053","BenchmarkTest00053","crypto","true","327"
+"13","Authentication Request Identified","GET https://localhost:8443/benchmark/xpathi-00/BenchmarkTest00852?BenchmarkTest00852=2222&amp;password=ZAP&amp;username=ZAP","BenchmarkTest00852","xpathi","false","643"
+"14","Cookie Poisoning","POST https://localhost:8443/benchmark/securecookie-00/BenchmarkTest00405","BenchmarkTest00405","securecookie","false","614"
+"19","User Controllable HTML Element Attribute (Potential XSS)","GET https://localhost:8443/benchmark/xss-00/BenchmarkTest00030.html?BenchmarkTest00030=SafeText","BenchmarkTest00030","xss","true","79"

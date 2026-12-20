@@ -1,0 +1,8 @@
+﻿Nhóm,Đặc trưng,Ví dụ từ khóa được đếm
+Cấu trúc (6),"Độ dài token, số dòng, số nhánh, số vòng lặp, số khối try/catch, độ sâu ngoặc","if, switch, for, while, catch"
+Cơ sở dữ liệu (2),Truy vấn ghép chuỗi; truy vấn có tham số,executeQuery; prepareStatement
+Hệ thống (2),Gọi lệnh hệ điều hành; đọc ghi tệp,ProcessBuilder; FileInputStream
+Mật mã (3),Gọi hàm mật mã; thuật toán yếu; số ngẫu nhiên,"Cipher; MD5, DES; Random"
+Web và XML (2),"Đọc ghi yêu cầu HTTP; LDAP, XPath, XML, giải tuần tự",getParameter; DocumentBuilder
+Làm sạch (1),Lời gọi bảo vệ,"setSecure, escapeHtml, setFeature"
+Semgrep (2),Có cảnh báo hay không; số cảnh báo,–

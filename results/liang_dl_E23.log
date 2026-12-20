@@ -1,0 +1,23 @@
+data {'n': 2740, 'pos': 1415, 'neg': 1325, 'tok_median': 299, 'tok_p95': 563, 'tok_max': 857, 'dup_groups': 4, 'dup_samples': 8, 'dup_conflict_groups': 0}
+E2 GRU 0 0.9857
+E2 GRU 1 0.9877
+E2 GRU 2 0.9514
+E2 GRU 3 0.9711
+E2 GRU 4 0.9982
+E2 CNN 0 1.0
+E2 CNN 1 1.0
+E2 CNN 2 0.9965
+E2 CNN 3 0.9825
+E2 CNN 4 0.9982
+E3 cmdi 0.992 semgrep 0.6648
+E3 crypto 0.4803 semgrep 1.0
+E3 hash 0.0 semgrep 0.8165
+E3 ldapi 0.871 semgrep 0.642
+E3 pathtraver 1.0 semgrep 0.6685
+E3 securecookie 0.56 semgrep 1.0
+E3 sqli 0.9907 semgrep 0.7281
+E3 trustbound 0.9007 semgrep 0.7684
+E3 weakrand 0.4725 semgrep 1.0
+E3 xpathi 1.0 semgrep 0.6667
+E3 xss 0.8865 semgrep 0.7266
+done

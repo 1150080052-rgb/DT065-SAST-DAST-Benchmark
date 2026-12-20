@@ -1,0 +1,6 @@
+﻿Bộ dữ liệu,Ngôn ngữ,Quy mô,Nguồn nhãn,Vai trò trong đề tài
+OWASP Benchmark 1.2,Java,"2.740 ca, 11 nhóm CWE",Người dựng bộ dữ liệu,Bộ chính
+"MegaVul, bản Java [19]",Java,"41.949 hàm, 362 kho, 775 CVE",Commit sửa CVE,Bộ chính
+Juliet 1.3 [3],"C/C++, Java",8.227 hàm Java trích được ở 10 nhóm CWE,Người dựng bộ dữ liệu,Thử bổ sung
+Big-Vul [10],C/C++,"348 dự án, 3.754 CVE",Commit sửa CVE,Không dùng
+CVEfixes [2],Nhiều ngôn ngữ,"1.754 dự án, 5.365 CVE, 50.322 hàm",Commit sửa CVE,Không dùng

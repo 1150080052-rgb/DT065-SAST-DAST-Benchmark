@@ -1,0 +1,2 @@
+﻿"Tool","Dataset","TotalTestcases","TP","FP","FN","TN","Precision","Recall","F1_Score","Specificity","Status"
+"Semgrep 1.180.0","OWASP Benchmark 1.2","2740","1118","552","297","773","0.6695","0.7901","0.7248","0.5834","Preliminary - CWE mapping heuristic"

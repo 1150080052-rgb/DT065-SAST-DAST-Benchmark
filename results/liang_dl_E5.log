@@ -1,0 +1,12 @@
+data {'n': 2740, 'pos': 1415, 'neg': 1325, 'tok_median': 299, 'tok_p95': 563, 'tok_max': 857, 'dup_groups': 4, 'dup_samples': 8, 'dup_conflict_groups': 0}
+E5 0 CNN 0.9085 LR 0.8897
+E5 0 BGRU 0.9123 LR 0.8897
+E5 1 CNN 0.9119 LR 0.8916
+E5 1 BGRU 0.8946 LR 0.8916
+E5 2 CNN 0.8836 LR 0.8783
+E5 2 BGRU 0.9234 LR 0.8783
+E5 3 CNN 0.8881 LR 0.8858
+E5 3 BGRU 0.8799 LR 0.8858
+E5 4 CNN 0.8964 LR 0.8831
+E5 4 BGRU 0.911 LR 0.8831
+done

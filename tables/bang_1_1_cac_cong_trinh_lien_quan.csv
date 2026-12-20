@@ -1,0 +1,10 @@
+﻿Công trình,Cách làm và dữ liệu,Kết quả liên quan,Điểm còn thiếu so với mục tiêu đề tài
+"Mateo Tudela và cs, 2020 [17]","SAST, DAST, IAST trên 320 ca OWASP Benchmark","FindSecBugs: Recall 0,99, FPR 0,67, F1 0,74; ZAP: F1 0,45","Chỉ lấy mẫu 320 ca, không có mô hình học"
+"Li Z. và cs, 2022 (SySeVR) [15]","Cắt lát mã, Word2Vec, mạng hồi quy; C/C++","BGRU: F1 92,6%",Dữ liệu phần lớn là mã tổng hợp
+"Chakraborty và cs, 2022 (ReVeal) [5]",Mạng đồ thị; mã Chromium và Debian,"F1 41,25%; mô hình cũ giảm hơn 50% hiệu năng trên mã thật","Không xét Java, không so với SAST"
+"Fu và Tantithamthavorn, 2022 (LineVul) [11]",Transformer; Big-Vul,"F1 0,91 ở mức hàm",C/C++; Big-Vul còn nhiều nhãn sai và bản trùng [7]
+"Croft và cs, 2023 [7]",Đánh giá chất lượng bốn bộ dữ liệu lỗ hổng,"20–71% nhãn không chính xác, 17–99% bản ghi trùng",Không huấn luyện trên Java
+"Li K. và cs, 2023 [14]",Bảy công cụ SAST; OWASP và 165 CVE Java,"Từng công cụ phát hiện tối đa 12,7%; gộp cả bảy vẫn sót 70,9%",Không có mô hình học
+"Bennett và cs, 2024 [1]","Bốn công cụ SAST, viết thêm luật Semgrep; 170 lỗ hổng","Từng công cụ 11,2–26,5%; gộp 38,8%; sau khi thêm luật 44,7%",Cải thiện dựa vào luật viết tay
+"Ding và cs, 2025 (PrimeVul) [8]",Mô hình ngôn ngữ cho mã; dữ liệu khử trùng,"Mô hình 7B: F1 68,26% trên Big-Vul, 3,09% trên PrimeVul",C/C++; cần GPU
+"Liang và cs, 2025 [16]",Bài tổng quan về học sâu cho mã nguồn,"Nêu hạn chế về dữ liệu, giải thích, khái quát, chi phí",Không chạy thực nghiệm riêng

@@ -1,0 +1,10 @@
+﻿model,Precision,Recall,F1,dF1_vs_M0,folds_tot_hon,dFP,dFN
+M0 Semgrep any finding,0.6948,0.8996,0.7839+-0.0096,0.0,0/25,0.0,0.0
+M4 RF Semgrep + FSB + dong thuan | nguong max-F1,0.6974,0.9556,0.8061+-0.0126,0.0222,24/25,5.6,-15.8
+M4 RF Semgrep + FSB + dong thuan | nguong Recall~M0,0.7161,0.9016,0.7980+-0.0138,0.0141,21/25,-10.7,-0.6
+A2 M4 bo agree_sg_fsb | nguong max-F1,0.6973,0.9551,0.8058+-0.0124,0.0219,25/25,5.6,-15.7
+A2 M4 bo agree_sg_fsb | nguong Recall~M0,0.7162,0.8994,0.7972+-0.0131,0.0133,22/25,-11.0,0.1
+A3 M4 bo cot loai bug FSB | nguong max-F1,0.7027,0.9363,0.8026+-0.0115,0.0187,24/25,0.3,-10.4
+A3 M4 bo cot loai bug FSB | nguong Recall~M0,0.7109,0.9054,0.7963+-0.0135,0.0124,20/25,-7.7,-1.6
+"A4 chi 4 co nhi phan (semgrep, fsb, fsb p<=2, dong thuan) | nguong max-F1",0.7049,0.8996,0.7902+-0.0099,0.0063,25/25,-5.2,0.0
+"A4 chi 4 co nhi phan (semgrep, fsb, fsb p<=2, dong thuan) | nguong Recall~M0",0.7049,0.8996,0.7902+-0.0099,0.0063,25/25,-5.2,0.0

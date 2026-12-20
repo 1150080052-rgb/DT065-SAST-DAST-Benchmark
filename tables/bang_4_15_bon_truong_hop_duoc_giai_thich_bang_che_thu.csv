@@ -1,0 +1,5 @@
+﻿Trường hợp,"Mã mẫu, dự án",Xác suất,Token có |ΔP| lớn nhất
+Đoán đúng có lỗi,"MVJ_13548, WxJava (CWE-611)","0,821","“.” (0,0088), DocumentBuilderFactory (0,0079), “=” (0,0063)"
+Cảnh báo giả,"MVJ_22382, CoreNLP (CWE-611)","0,796","“.” (0,0680), DocumentBuilderFactory (0,0558), “=” (0,0337)"
+Bỏ sót,"MVJ_02682, stroom (CWE-611)","0,126","boolean (−0,0524), FUN1 (−0,0398), private (−0,0381)"
+Đoán đúng an toàn,MVJ_04105 (CWE-400),"0,076","“(” (−0,0150), for (−0,0127), “.” (−0,0119)"

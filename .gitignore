@@ -1,0 +1,30 @@
+# Môi trường Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Mã nguồn và gói dữ liệu tải từ nơi khác (xem README, mục 5)
+BenchmarkJava/
+downloads/
+data/_semgrep_tmp/
+
+# Bản giải nén của các tệp .zip trong results/
+results/zap_active_scan_alerts.json
+results/spotbugsXml.xml
+
+# Thông tin bí mật
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+
+# Tệp tạm của Office, IDE, hệ điều hành
+~$*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

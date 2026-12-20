@@ -1,0 +1,4 @@
+﻿Semgrep version: 1.180.0
+Executable: .venv\Scripts\semgrep.exe
+Python environment: .venv
+Project: D:\ATTT\DT065

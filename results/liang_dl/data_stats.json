@@ -1,0 +1,11 @@
+{
+  "n": 2740,
+  "pos": 1415,
+  "neg": 1325,
+  "tok_median": 299,
+  "tok_p95": 563,
+  "tok_max": 857,
+  "dup_groups": 4,
+  "dup_samples": 8,
+  "dup_conflict_groups": 0
+}

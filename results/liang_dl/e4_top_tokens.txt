@@ -1,0 +1,52 @@
+== day ve CO lo hong ==
++2.171  ( "sha1"
++2.171  "sha1"
++2.171  "sha1" ,
++1.609  "md5" )
++1.609  "md5"
++1.609  ( "md5"
++1.303  false" )
++1.303  false"
++1.303  ( false
++1.303  to: false"
++1.191  ; if
++1.072  ( "des"
++1.072  "des"
++1.072  "des" )
++1.006  ==
++1.004  false )
++1.003  "hashalg1"
++1.003  , "sha512"
++1.003  "sha512"
++1.003  "hashalg1" ,
++1.003  ( "hashalg1"
++1.003  "sha512" )
++0.867  false
++0.761  new java.util.random
++0.761  java.util.random (
+== day ve AN TOAN ==
+-1.481  1 )
+-1.472  = "alsosafe"
+-1.472  "alsosafe"
+-1.472  "alsosafe" ;
+-1.441  "barbarians_at_the_gate" ;
+-1.441  "barbarians_at_the_gate"
+-1.441  = "barbarians_at_the_gate"
+-1.361  ( "sha-256"
+-1.361  "sha-256"
+-1.361  "sha-256" )
+-1.330  to: true"
+-1.330  true"
+-1.330  true" )
+-1.277  ( 1
+-1.231  ( "sha-512"
+-1.231  "sha-512"
+-1.231  "sha-512" ,
+-1.200  = org.owasp.esapi.esapi.encoder
+-1.122  "hashalg2" ,
+-1.122  , "sha5"
+-1.122  "sha5" )
+-1.122  "sha5"
+-1.122  ( "hashalg2"
+-1.122  "hashalg2"
+-0.963  ( (

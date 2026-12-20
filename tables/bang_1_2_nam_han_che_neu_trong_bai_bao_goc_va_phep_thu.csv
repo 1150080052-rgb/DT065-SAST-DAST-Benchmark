@@ -1,0 +1,6 @@
+﻿Mục trong bài,Nội dung hạn chế,Phép thử của đề tài
+6.1.1,Phụ thuộc lượng lớn dữ liệu có nhãn tốt; nhãn nhiễu và mất cân bằng làm giảm kết quả,"Làm sạch MegaVul-Java, giữ tỷ lệ lỗi tự nhiên ở Test, so với OWASP"
+6.1.2,Khó giải thích vì sao mô hình đưa ra dự đoán,Che thử từng cụm token và đọc lại mã nguồn của ca được chọn
+6.1.3,Khái quát kém sang ngôn ngữ hoặc loại lỗ hổng khác,Giấu từng nhóm CWE; huấn luyện trên OWASP rồi chấm trên Juliet
+6.1.4,"Phải đánh đổi giữa hiệu năng và chi phí tiền xử lý, tính toán","Đo số tham số, thời gian huấn luyện và thời gian suy luận trên CPU"
+3.3,Chuỗi token làm mất thông tin luồng điều khiển và luồng dữ liệu,"Ghép thêm đặc trưng tĩnh và cảnh báo của Semgrep, rồi lược bỏ để đo phần đóng góp"

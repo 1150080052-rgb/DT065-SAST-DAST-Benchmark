@@ -1,0 +1,24 @@
+data {'n': 2740, 'pos': 1415, 'neg': 1325, 'tok_median': 299, 'tok_p95': 563, 'tok_max': 857, 'dup_groups': 4, 'dup_samples': 8, 'dup_conflict_groups': 0}
+E1R 1 BGRU 0 0.9858 205.4
+E1R 1 BGRU 1 0.9876 193.5
+E1R 1 BGRU 2 0.9912 203.4
+E1R 1 BGRU 3 0.9659 194.6
+E1R 1 BGRU 4 0.9767 236.8
+E1R 1 LSTM 0 0.9464 23.4
+E1R 1 LSTM 1 0.9286 22.7
+E1R 1 LSTM 2 0.955 23.6
+E1R 1 LSTM 3 0.8954 23.8
+E1R 1 LSTM 4 0.9282 23.0
+done
+data {'n': 2740, 'pos': 1415, 'neg': 1325, 'tok_median': 299, 'tok_p95': 563, 'tok_max': 857, 'dup_groups': 4, 'dup_samples': 8, 'dup_conflict_groups': 0}
+E1R 2 BGRU 0 0.9697 224.0
+E1R 2 BGRU 1 0.9965 204.6
+E1R 2 BGRU 2 0.9929 196.3
+E1R 2 BGRU 3 0.9768 215.0
+E1R 2 BGRU 4 0.9877 205.7
+E1R 2 LSTM 0 0.9802 23.1
+E1R 2 LSTM 1 0.9514 22.8
+E1R 2 LSTM 2 0.9393 28.8
+E1R 2 LSTM 3 0.9628 22.7
+E1R 2 LSTM 4 0.9679 23.2
+done

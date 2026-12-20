@@ -1,0 +1,9 @@
+{
+  "dataset": "megavul_java",
+  "config": "p/java",
+  "n_samples": 37824,
+  "total_findings": 213,
+  "flagged_samples": 161,
+  "scan_time_s": 1183.5,
+  "workers": 4
+}

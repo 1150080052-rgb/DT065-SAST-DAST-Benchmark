@@ -1,0 +1,12 @@
+﻿model,threshold,TP,FP,FN,TN,Precision,Recall,F1,Specificity,FPR
+"Semgrep (any finding), tap test",-,259,106,24,159,0.7096,0.9152,0.7994,0.6,0.4
+"FindSecBugs (any finding), tap test",-,283,236,0,29,0.5453,1.0,0.7057,0.1094,0.8906
+"Semgrep OR FindSecBugs, tap test",-,283,241,0,24,0.5401,1.0,0.7014,0.0906,0.9094
+A. Dac trung theo bai (Semgrep+ZAP) - doi chung | nguong 0.30 (theo bai),0.3,259,104,24,161,0.7135,0.9152,0.8019,0.6075,0.3925
+A. Dac trung theo bai (Semgrep+ZAP) - doi chung | nguong max F1 tren train-CV,0.32,259,104,24,161,0.7135,0.9152,0.8019,0.6075,0.3925
+B. A + tom tat SpotBugs/FindSecBugs | nguong 0.30 (theo bai),0.3,262,93,21,172,0.738,0.9258,0.8213,0.6491,0.3509
+B. A + tom tat SpotBugs/FindSecBugs | nguong max F1 tren train-CV,0.39,260,90,23,175,0.7429,0.9187,0.8215,0.6604,0.3396
+C. B + loai bug FindSecBugs | nguong 0.30 (theo bai),0.3,259,94,24,171,0.7337,0.9152,0.8145,0.6453,0.3547
+C. B + loai bug FindSecBugs | nguong max F1 tren train-CV,0.23,264,97,19,168,0.7313,0.9329,0.8199,0.634,0.366
+D. C + dac trung chi tiet Semgrep | nguong 0.30 (theo bai),0.3,259,101,24,164,0.7194,0.9152,0.8056,0.6189,0.3811
+D. C + dac trung chi tiet Semgrep | nguong max F1 tren train-CV,0.22,267,104,16,161,0.7197,0.9435,0.8165,0.6075,0.3925

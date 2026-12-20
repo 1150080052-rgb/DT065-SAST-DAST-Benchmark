@@ -1,0 +1,2 @@
+﻿Scan,Tool,Version,Dataset,Status,VerifiedTP,VerifiedFP,VerifiedFN,Notes
+Pilot,ZAP,2.17.0,OWASP Benchmark 1.2,Partial,1,Unknown,Unknown,"One verified CWE-614 finding: BenchmarkTest00736; FP/FN not established"

@@ -1,0 +1,6 @@
+﻿"TestName","Tool","Alert","AlertCWE","ExpectedVuln","ExpectedCWE","Classification","Evidence"
+"BenchmarkTest00051","Semgrep 1.180.0","tainted-cmd-from-http-request","78","false","78","Needs further investigation","Request parameter concatenated into shell command; exploitability requires further verification."
+"BenchmarkTest00063","Semgrep 1.180.0","httpservlet-path-traversal","22","false","22","Potential FP","Constant condition (7*18)+106 > 200 is always true; bar receives a fixed string instead of cookie input."
+"BenchmarkTest00064","Semgrep 1.180.0","httpservlet-path-traversal","22","false","22","Potential FP","Constant condition forces fixed filename; line 79 opens that fixed path, while line 92 only closes the stream."
+"BenchmarkTest00090","Semgrep 1.180.0","tainted-cmd-from-http-request","78","false","78","Potential FP","Condition (7*42)-86 > 200 is always true, so bar receives a constant string rather than request input."
+"BenchmarkTest00097","Semgrep 1.180.0","no-direct-response-writer","79","false","501","Potential FP","Expected CWE-501 (trust boundary violation); Semgrep reports CWE-79. The constant condition and HTML encoding suggest the XSS alert may be a false positive."

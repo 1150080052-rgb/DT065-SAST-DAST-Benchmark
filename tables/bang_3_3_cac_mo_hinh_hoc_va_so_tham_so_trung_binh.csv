@@ -1,0 +1,10 @@
+﻿Mô hình,Cấu trúc,OWASP,MegaVul-Java
+LogReg,Hồi quy logistic trên túi cụm 1–2 token,3.045,29.960
+LSTM,"Nhúng 64, một tầng 64 đơn vị, lấy cực đại theo thời gian",97.998,766.606
+GRU,"Như LSTM, thay ô nhớ bằng GRU",89.678,758.286
+BLSTM,"LSTM hai chiều, đầu ra 128 chiều",131.342,799.950
+BGRU,"GRU hai chiều, đầu ra 128 chiều",114.702,783.310
+CNN,"Nhúng 64, cửa sổ 3, 5 và 7, mỗi cỡ 64 bộ lọc",126.478,795.086
+MLP tĩnh,"18 đặc trưng, một tầng ẩn 32 đơn vị",705,705
+CNN+SAST,"Ghép CNN và nhánh tĩnh, lớp nhúng học từ đầu",141.550,810.158
+CNN+SAST+W2V,"Như CNN+SAST, lớp nhúng khởi tạo bằng Word2Vec",141.550,810.158

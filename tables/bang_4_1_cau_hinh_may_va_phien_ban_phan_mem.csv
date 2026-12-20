@@ -1,0 +1,5 @@
+﻿Thành phần,Cấu hình hoặc phiên bản
+"Bộ xử lý, bộ nhớ","Intel Core i5-12500H, 16 GB RAM, không dùng GPU"
+Hệ điều hành,Windows 11
+Ngôn ngữ và thư viện,"Python 3.10.11, PyTorch 2.14.1 (bản CPU), scikit-learn 1.7.2, gensim 4.4.0"
+Công cụ quét,"Semgrep 1.180.0, FindSecBugs 1.14.0, OWASP ZAP 2.17.0"

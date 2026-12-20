@@ -1,0 +1,27 @@
+﻿Manual review follow-up — OWASP Benchmark Java 1.2
+
+BenchmarkTest00063
+- Ground truth: safe (false), CWE-22.
+- Source: constant condition evaluates to 232 > 200; bar receives a constant string.
+- Sink: FileInputStream opens TESTFILES_DIR + bar.
+- Assessment: likely false positive for request-controlled path traversal, but verify the resulting path and file behavior before confirming.
+
+BenchmarkTest00064
+- Ground truth: safe (false), CWE-22.
+- Source: constant condition evaluates to 232 > 200; bar receives a constant string.
+- Sink: FileOutputStream opens TESTFILES_DIR + bar.
+- Assessment: likely false positive for request-controlled path traversal, but verify the resulting path and file behavior before confirming.
+
+BenchmarkTest00090
+- Ground truth: safe (false), CWE-78.
+- Source: constant condition evaluates to 208 > 200; bar receives a constant string.
+- Sink: Runtime.exec(cmd + bar).
+- Assessment: likely false positive for request-controlled command injection, but verify the constructed command and platform-specific behavior before confirming.
+
+Status: preliminary manual review; not yet confirmed.
+
+Additional path evidence
+- Utils.USERDIR is System.getProperty("user.dir") + File.separator.
+- Utils.TESTFILES_DIR is USERDIR + "testfiles" + File.separator.
+- The build contains target\tomcat9x\testfiles\This_should_always_happen (0 bytes).
+- This supports that the constant filename is used under the benchmark testfiles directory; it does not alone prove runtime safety or confirm the scanner alert as FP.

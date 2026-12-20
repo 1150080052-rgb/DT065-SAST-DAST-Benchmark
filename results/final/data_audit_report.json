@@ -1,0 +1,448 @@
+{
+  "owasp": {
+    "dataset": "OWASP Benchmark Java 1.2",
+    "dedup": {
+      "n_raw": 2740,
+      "n_conflict_groups": 0,
+      "n_conflict_rows_removed": 0,
+      "n_dup_groups": 4,
+      "n_dup_rows_removed": 4,
+      "n_clean": 2736,
+      "pos_clean": 1415,
+      "neg_clean": 1321
+    },
+    "tok_len": {
+      "min": 72,
+      "median": 299,
+      "p95": 563,
+      "max": 857
+    },
+    "cwe_counts": [
+      {
+        "category": "cmdi",
+        "cwe": "CWE-78",
+        "0": 125,
+        "1": 126
+      },
+      {
+        "category": "crypto",
+        "cwe": "CWE-327",
+        "0": 116,
+        "1": 130
+      },
+      {
+        "category": "hash",
+        "cwe": "CWE-328",
+        "0": 107,
+        "1": 129
+      },
+      {
+        "category": "ldapi",
+        "cwe": "CWE-90",
+        "0": 32,
+        "1": 27
+      },
+      {
+        "category": "pathtraver",
+        "cwe": "CWE-22",
+        "0": 135,
+        "1": 133
+      },
+      {
+        "category": "securecookie",
+        "cwe": "CWE-614",
+        "0": 31,
+        "1": 36
+      },
+      {
+        "category": "sqli",
+        "cwe": "CWE-89",
+        "0": 232,
+        "1": 272
+      },
+      {
+        "category": "trustbound",
+        "cwe": "CWE-501",
+        "0": 43,
+        "1": 83
+      },
+      {
+        "category": "weakrand",
+        "cwe": "CWE-330",
+        "0": 272,
+        "1": 218
+      },
+      {
+        "category": "xpathi",
+        "cwe": "CWE-643",
+        "0": 20,
+        "1": 15
+      },
+      {
+        "category": "xss",
+        "cwe": "CWE-79",
+        "0": 208,
+        "1": 246
+      }
+    ],
+    "splits": {
+      "split_s0": {
+        "n_train": 1915,
+        "pos_train": 990,
+        "n_val": 410,
+        "pos_val": 212,
+        "n_test": 411,
+        "pos_test": 213,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0
+      },
+      "split_s1": {
+        "n_train": 1915,
+        "pos_train": 990,
+        "n_val": 410,
+        "pos_val": 212,
+        "n_test": 411,
+        "pos_test": 213,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0
+      },
+      "split_s2": {
+        "n_train": 1915,
+        "pos_train": 990,
+        "n_val": 410,
+        "pos_val": 212,
+        "n_test": 411,
+        "pos_test": 213,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0
+      },
+      "split_s3": {
+        "n_train": 1915,
+        "pos_train": 990,
+        "n_val": 410,
+        "pos_val": 212,
+        "n_test": 411,
+        "pos_test": 213,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0
+      },
+      "split_s4": {
+        "n_train": 1915,
+        "pos_train": 990,
+        "n_val": 410,
+        "pos_val": 212,
+        "n_test": 411,
+        "pos_test": 213,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0
+      }
+    }
+  },
+  "megavul_java": {
+    "dataset": "MegaVul-Java (MSR 2024)",
+    "original_split_audit": {
+      "n_raw": 41949,
+      "pos_raw": 2433,
+      "neg_raw": 39516,
+      "exact_dups_raw": 1342,
+      "exact_label_conflicts_raw": 11,
+      "orig_leak_tr_va": 156,
+      "orig_leak_tr_te": 203,
+      "orig_leak_va_te": 60,
+      "orig_repo_overlap_tr_te": 312,
+      "orig_test_repos": 313
+    },
+    "dedup": {
+      "n_raw": 41949,
+      "n_conflict_groups": 29,
+      "n_conflict_rows_removed": 633,
+      "n_dup_groups": 1418,
+      "n_dup_rows_removed": 3492,
+      "n_clean": 37824,
+      "pos_clean": 2265,
+      "neg_clean": 35559,
+      "n_short_lt5_removed": 0
+    },
+    "n_repos_clean": 362,
+    "n_cves_clean": 774,
+    "tok_len": {
+      "min": 5,
+      "median": 52,
+      "p95": 311,
+      "max": 5897
+    },
+    "top_cwes_vuln": {
+      "CWE-79": 242,
+      "CWE-611": 175,
+      "CWE-22": 168,
+      "CWE-89": 155,
+      "CWE-Other": 142,
+      "CWE-264": 96,
+      "CWE-502": 89,
+      "CWE-400": 81,
+      "CWE-20": 76,
+      "CWE-200": 55,
+      "CWE-74": 52,
+      "CWE-770": 51
+    },
+    "top_repos": {
+      "android": 14153,
+      "xwiki/xwiki-platform": 2498,
+      "jenkinsci/jenkins": 717,
+      "codenameone/CodenameOne": 633,
+      "vaadin/framework": 587,
+      "chromium": 564,
+      "netty": 531,
+      "theonedev/onedev": 431,
+      "hazelcast": 408,
+      "dogtagpki/pki": 375
+    },
+    "splits": {
+      "split_s0": {
+        "n_train": 27559,
+        "pos_train": 1517,
+        "n_val": 5349,
+        "pos_val": 363,
+        "n_test": 4916,
+        "pos_test": 385,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 230,
+        "groups_val": 70,
+        "groups_test": 62,
+        "group_overlap": 0
+      },
+      "split_s1": {
+        "n_train": 27622,
+        "pos_train": 1515,
+        "n_val": 5139,
+        "pos_val": 373,
+        "n_test": 5063,
+        "pos_test": 377,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 245,
+        "groups_val": 59,
+        "groups_test": 58,
+        "group_overlap": 0
+      },
+      "split_s2": {
+        "n_train": 27391,
+        "pos_train": 1531,
+        "n_val": 4982,
+        "pos_val": 381,
+        "n_test": 5451,
+        "pos_test": 353,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 230,
+        "groups_val": 66,
+        "groups_test": 66,
+        "group_overlap": 0
+      },
+      "split_s3": {
+        "n_train": 27992,
+        "pos_train": 1495,
+        "n_val": 5011,
+        "pos_val": 380,
+        "n_test": 4821,
+        "pos_test": 390,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 233,
+        "groups_val": 62,
+        "groups_test": 67,
+        "group_overlap": 0
+      },
+      "split_s4": {
+        "n_train": 28228,
+        "pos_train": 1488,
+        "n_val": 4629,
+        "pos_val": 393,
+        "n_test": 4967,
+        "pos_test": 384,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 241,
+        "groups_val": 57,
+        "groups_test": 64,
+        "group_overlap": 0
+      }
+    }
+  },
+  "juliet_java": {
+    "dataset": "NIST SARD Juliet Java v1.3 (10 OWASP-matched CWEs, variants 01-17)",
+    "dedup": {
+      "n_raw": 8227,
+      "n_conflict_groups": 0,
+      "n_conflict_rows_removed": 0,
+      "n_dup_groups": 1002,
+      "n_dup_rows_removed": 3476,
+      "n_clean": 4751,
+      "pos_clean": 2375,
+      "neg_clean": 2376
+    },
+    "n_templates": 144,
+    "tok_len": {
+      "min": 22,
+      "median": 297,
+      "p95": 515,
+      "max": 1058
+    },
+    "cwe_counts": [
+      {
+        "category": "cmdi",
+        "cwe": "CWE-78",
+        "0": 60,
+        "1": 187
+      },
+      {
+        "category": "crypto",
+        "cwe": "CWE-327",
+        "0": 30,
+        "1": 34
+      },
+      {
+        "category": "hash",
+        "cwe": "CWE-328",
+        "0": 30,
+        "1": 51
+      },
+      {
+        "category": "ldapi",
+        "cwe": "CWE-90",
+        "0": 26,
+        "1": 188
+      },
+      {
+        "category": "pathtraver",
+        "cwe": "CWE-23",
+        "0": 60,
+        "1": 187
+      },
+      {
+        "category": "pathtraver",
+        "cwe": "CWE-36",
+        "0": 60,
+        "1": 187
+      },
+      {
+        "category": "securecookie",
+        "cwe": "CWE-614",
+        "0": 30,
+        "1": 17
+      },
+      {
+        "category": "sqli",
+        "cwe": "CWE-89",
+        "0": 1676,
+        "1": 1015
+      },
+      {
+        "category": "weakrand",
+        "cwe": "CWE-338",
+        "0": 30,
+        "1": 34
+      },
+      {
+        "category": "xpathi",
+        "cwe": "CWE-643",
+        "0": 314,
+        "1": 203
+      },
+      {
+        "category": "xss",
+        "cwe": "CWE-80",
+        "0": 60,
+        "1": 272
+      }
+    ],
+    "splits": {
+      "split_s0": {
+        "n_train": 3325,
+        "pos_train": 1646,
+        "n_val": 704,
+        "pos_val": 373,
+        "n_test": 722,
+        "pos_test": 356,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 101,
+        "groups_val": 22,
+        "groups_test": 21,
+        "group_overlap": 0
+      },
+      "split_s1": {
+        "n_train": 3317,
+        "pos_train": 1643,
+        "n_val": 709,
+        "pos_val": 374,
+        "n_test": 725,
+        "pos_test": 358,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 100,
+        "groups_val": 22,
+        "groups_test": 22,
+        "group_overlap": 0
+      },
+      "split_s2": {
+        "n_train": 3284,
+        "pos_train": 1664,
+        "n_val": 727,
+        "pos_val": 355,
+        "n_test": 740,
+        "pos_test": 356,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 101,
+        "groups_val": 22,
+        "groups_test": 21,
+        "group_overlap": 0
+      },
+      "split_s3": {
+        "n_train": 3302,
+        "pos_train": 1663,
+        "n_val": 723,
+        "pos_val": 356,
+        "n_test": 726,
+        "pos_test": 356,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 102,
+        "groups_val": 21,
+        "groups_test": 21,
+        "group_overlap": 0
+      },
+      "split_s4": {
+        "n_train": 3326,
+        "pos_train": 1645,
+        "n_val": 724,
+        "pos_val": 357,
+        "n_test": 701,
+        "pos_test": 373,
+        "token_overlap_tr_va": 0,
+        "token_overlap_tr_te": 0,
+        "token_overlap_va_te": 0,
+        "groups_train": 101,
+        "groups_val": 21,
+        "groups_test": 22,
+        "group_overlap": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+﻿Nhận định trong bài gốc,Kết quả đo được,Đánh giá
+Mạng hai chiều hơn mạng một chiều; BGRU nổi bật trong nhóm chuỗi token,"F1 OWASP: BGRU 0,991, GRU 0,981; BLSTM 0,985, LSTM 0,960. F1 MegaVul-Java: LSTM 0,317, BGRU 0,313",Đúng trên OWASP; không rõ trên mã thật
+Word2Vec giúp biểu diễn token,"F1 OWASP-Masked từ 0,950 lên 0,964; AUPRC MegaVul-Java seed 0 tăng 0,039 (p = 0,014)","Cùng chiều, mức tăng nhỏ"
+"6.1.1: phụ thuộc dữ liệu, nhiễu, mất cân bằng","F1 của mô hình đề xuất: 0,999 trên OWASP, 0,336 trên MegaVul-Java",Xác nhận
+6.1.2: khó giải thích,Che thử chỉ ra cụm API ở ca XXE và phát hiện một nhãn đáng ngờ,"Giảm bớt, chưa giải quyết"
+6.1.3: khái quát kém,"CNN trượt nhóm hash; AUROC từ OWASP sang Juliet còn khoảng 0,5 với LSTM và BGRU",Xác nhận; ghép SAST giúp một phần
+6.1.4: chi phí tính toán,"Thời gian huấn luyện trên MegaVul-Java: CNN+SAST+W2V 32,3 giây, BGRU 258,8 giây",Có phương án rẻ hơn trên CPU
+3.3: chuỗi token mất thông tin cấu trúc,Cảnh báo giả ở hàm đã vá; mô hình bỏ qua lệnh bảo vệ,Xác nhận; 18 đặc trưng chưa bù đủ

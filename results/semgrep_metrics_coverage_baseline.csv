@@ -1,0 +1,2 @@
+﻿"Tool","Dataset","Method","TotalTestcases","TP","FP","FN","TN","Precision","Recall","F1","Specificity","Status"
+"Semgrep 1.180.0","OWASP Benchmark 1.2","Any finding per testcase","2740","1273","560","142","765","0.69449","0.899647","0.783867","0.577358","Baseline only - CWE relevance not validated"
