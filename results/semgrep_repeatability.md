@@ -15,7 +15,7 @@ The three runs produced the same number of findings in this environment.
 Scan time varied slightly. This supports run-to-run consistency for this setup,
 but does not establish detection accuracy or generalize to other environments.
 The previous pilot reported 2,409 findings, whereas these repeated runs reported
-2404; the difference must be investigated before final reporting.
+2,404. The difference is explained under "Configuration discrepancy" below.
 
 ## Configuration discrepancy
 The initial pilot reported 2,409 findings, while three repeated scans using

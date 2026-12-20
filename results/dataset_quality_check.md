@@ -17,5 +17,6 @@
 - CWE-501: 126
 - CWE-614: 67
 - CWE-90: 59
+- CWE-643: 35
 
 Note: No duplicate rows or testcase names were found. This check does not establish that the dataset contains no duplicate source code or train-test leakage.
