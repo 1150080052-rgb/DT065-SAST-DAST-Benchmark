@@ -1,0 +1,6 @@
+﻿Nhãn của ca,Phản hồi của ứng dụng,Số ca,ZAP báo CWE-614,ZAP không báo
+Có lỗi,Chạy bình thường,23,23,0
+Có lỗi,Có trang lỗi,13,0,13
+An toàn,Chạy bình thường,22,0,22
+An toàn,Có trang lỗi,9,0,9
+Tổng,,67,23,44

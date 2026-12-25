@@ -20,9 +20,9 @@ Bài báo chính: Liang và cộng sự, [A survey of source code vulnerability 
 
 | Thư mục | Nội dung |
 | --- | --- |
-| [reports/](reports) | Báo cáo Word và slide |
-| [figures/](figures) | 10 hình trong báo cáo, đặt tên theo số hình |
-| [tables/](tables) | 23 bảng trong báo cáo, mỗi bảng một tệp CSV |
+| [reports/](reports) | Báo cáo Word và slide. Bản cuối kỳ là [DT065_BaoCaoCuoiKy_45TrangDanhSo.docx](reports/DT065_BaoCaoCuoiKy_45TrangDanhSo.docx); `DT065_BaoCaoCuoiKy_7Phan.docx` là bản trước đó |
+| [figures/](figures) | 11 hình trong báo cáo, đặt tên theo số hình |
+| [tables/](tables) | 32 bảng trong báo cáo, mỗi bảng một tệp CSV |
 | [scripts/](scripts) | Mã nguồn: chuẩn bị dữ liệu, huấn luyện, kiểm định, vẽ hình |
 | [tests/](tests) | Kiểm thử tự động |
 | [data/](data) | Nhãn OWASP, MegaVul-Java gốc và ba bộ dữ liệu đã xử lý |
@@ -54,6 +54,9 @@ Các lệnh này dùng dữ liệu và checkpoint có sẵn trong repository, kh
 
 # Vẽ lại hình 3.2, 3.3 và 4.1 đến 4.6
 .venv\Scripts\python.exe scripts\plot_report_figures.py
+
+# Tính lại bảng 4.16 đến 4.21 và vẽ lại hình 4.7
+.venv\Scripts\python.exe scripts\report_extra_tables.py
 ```
 
 ## 5. Chạy lại từ đầu
@@ -116,7 +119,7 @@ F1 trung bình qua 5 seed của các mô hình học:
 
 ## 7. Giới hạn
 
-- OWASP ZAP mới ở mức chạy thử, có một ca được xác minh thủ công. Đề tài chưa chạy CodeQL.
+- OWASP ZAP mới ở mức chạy thử: chỉ có cảnh báo của luật thụ động, và mới chấm theo đúng mã CWE trên 67 ca securecookie (tìm được 23 trong 36 ca có lỗi, không báo nhầm ca nào). Đề tài chưa chạy CodeQL.
 - OWASP-Masked còn 2 đến 4 ca Test trùng chuỗi với Train hoặc Validation ở mỗi lần chia, nên chỉ dùng để xem độ nhạy.
 - Kiểm định Bootstrap và McNemar mới chạy trên seed 0.
 

@@ -1,0 +1,13 @@
+﻿Loại cảnh báo,Số cảnh báo,Số ca có lỗi,Số ca an toàn
+CSP: script-src unsafe-inline,5.492,1.415,1.325
+CSP: script-src unsafe-eval,5.492,1.415,1.325
+Modern Web Application,2.741,1.415,1.325
+Absence of Anti-CSRF Tokens,2.184,1.105,1.079
+Information Disclosure - Sensitive Information in URL,1.112,310,246
+Authentication Request Identified,818,441,377
+Session Management Response Identified,455,201,252
+User Controllable HTML Element Attribute (Potential XSS),368,190,178
+Timestamp Disclosure - Unix,116,28,15
+Application Error Disclosure,66,20,46
+Cookie Poisoning,34,18,16
+Cookie Without Secure Flag,23,23,0

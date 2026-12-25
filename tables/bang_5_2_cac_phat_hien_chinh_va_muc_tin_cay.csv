@@ -1,0 +1,9 @@
+﻿Phát hiện,Bằng chứng,Mức tin cậy
+Điểm cao trên OWASP không chuyển sang mã dự án thật,"F1 của các mạng học sâu từ 0,960–0,999 còn 0,304–0,336; Recall của Semgrep từ 0,90 còn 0,10",Cao
+Mạng đọc token dựa một phần vào chuỗi hằng,"Che chuỗi làm F1 của CNN và BGRU giảm 0,088 so với bản đã đổi tên",Cao
+"Xác suất gốc cao hơn tần suất lỗi thật, sửa được bằng hiệu chuẩn","ECE từ 0,128 còn 0,019; giảm ở cả sáu mô hình, trên 5 seed",Cao ở vùng xác suất thấp
+Mô hình ghép xếp hạng tốt hơn năm mạng của Liang,AUROC cao hơn cả năm mạng ở cả 5 seed; Bootstrap mới chạy trên seed 0,"Vừa, kiểm định mới một seed"
+Ghép cảnh báo SAST giúp ở nhóm lỗi chưa học,"LOCO: F1 trung bình 0,843 so với 0,766 của CNN; không thắng ở từng nhóm","Vừa, mới một lần chia"
+Juliet để lộ nhãn qua chữ ký hàm,"Bỏ chữ ký, AUROC của LSTM và BGRU từ 1,000 còn 0,518 và 0,505","Vừa, mới một seed"
+ZAP bỏ sót khi yêu cầu gửi đi làm ứng dụng lỗi,13 ca CWE-614 bị sót đều trả mã 500; 23 ca chạy bình thường đều được tìm thấy,"Vừa, mới một nhóm lỗi"
+Mô hình chú ý đến lời gọi API nhạy cảm,"Che thử ở ca XXE đoán đúng chỉ làm xác suất giảm tối đa 0,0088",Thấp

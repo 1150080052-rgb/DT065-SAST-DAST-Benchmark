@@ -1,0 +1,8 @@
+﻿Tệp trong scripts,Việc làm,Kết quả ghi ra
+prepare_datasets.py,"Bỏ chú thích, đổi tên, khử trùng, chia tập theo 5 seed",Ba tệp Parquet trong data/processed
+run_semgrep_extra.py,Bọc từng hàm MegaVul-Java và Juliet trong lớp giả rồi quét bằng Semgrep,Nhật ký JSON; cờ cảnh báo ghép vào tệp Parquet
+run_fair_experiments.py,"Tính 18 đặc trưng tĩnh, huấn luyện, khóa ngưỡng, chấm Test","Bảng điểm CSV, xác suất từng hàm (NPZ), mô hình (PT)"
+run_loco_ablation.py,Giấu lần lượt từng nhóm CWE của OWASP,owasp_loco_unseen_cwe.csv
+run_juliet_deshortcut.py,Bỏ chữ ký hàm rồi chấm lại trên Juliet,Hai bảng điểm CSV
+analyze_stats_xai.py,"Bootstrap, McNemar, che thử token",stats_and_xai_summary.json
+report_extra_tables.py,"Phân tích ZAP, Recall theo nhóm lỗi, hiệu chuẩn xác suất",Bảng 4.16–4.21 và Hình 4.7

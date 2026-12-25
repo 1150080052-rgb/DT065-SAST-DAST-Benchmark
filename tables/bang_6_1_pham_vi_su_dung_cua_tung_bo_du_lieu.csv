@@ -1,0 +1,5 @@
+﻿Bộ dữ liệu,Dùng để trả lời,Không nên dùng để
+OWASP Benchmark,Công cụ SAST và mạng học sâu khác nhau thế nào trên một chuẩn có nhãn rõ; mạng phụ thuộc bao nhiêu vào chuỗi hằng,"Kết luận về mã dự án thật; phân biệt các mạng sâu, vì hồi quy logistic đã đạt F1 0,9858"
+OWASP-Masked,Mô hình còn lại gì khi lối tắt chuỗi hằng bị chặn,"Xếp hạng chính thức, vì mỗi seed còn 2–4 ca Test trùng chuỗi với Train hoặc Validation"
+MegaVul-Java,Mô hình có khái quát được sang dự án chưa gặp không; nên đọc hàm nào trước,"Ước lượng khả năng tuyệt đối, vì nhãn lấy từ commit và chưa được rà tay"
+Juliet Java,Mô hình có bám vào dấu hiệu tắt như chữ ký hàm không,"Ước lượng hiệu năng thực tế, vì F1 gần 1 đến phần lớn từ dấu hiệu tắt"

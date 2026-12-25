@@ -14,9 +14,11 @@ Tên tệp theo đúng số hình trong báo cáo Word.
 | 4.4 | Phân bố F1 qua 5 seed | [hinh_4_4_f1_5_seed.png](hinh_4_4_f1_5_seed.png) | `plot_report_figures.py` |
 | 4.5 | F1 khi nhóm CWE bị giấu khỏi tập huấn luyện | [hinh_4_5_loco.png](hinh_4_5_loco.png) | `plot_report_figures.py` |
 | 4.6 | Thay đổi xác suất khi che từng cụm token ở hai hàm xử lý XML | [hinh_4_6_che_thu_token.png](hinh_4_6_che_thu_token.png) | `plot_report_figures.py` |
+| 4.7 | Đường hiệu chuẩn trước và sau trên MegaVul-Java, gộp 5 seed | [hinh_4_7_hieu_chuan.png](hinh_4_7_hieu_chuan.png) | `report_extra_tables.py` |
 
-Vẽ lại tám hình từ số liệu đã lưu:
+Vẽ lại chín hình từ số liệu đã lưu:
 
 ```powershell
 .venv\Scripts\python.exe scripts\plot_report_figures.py
+.venv\Scripts\python.exe scripts\report_extra_tables.py
 ```

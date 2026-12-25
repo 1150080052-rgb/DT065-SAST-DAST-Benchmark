@@ -98,6 +98,20 @@ Các bảng dưới đây được trích nguyên văn từ báo cáo Word, số
 | Word2Vec | Skip-gram, 64 chiều, cửa sổ 5, bỏ token xuất hiện dưới 2 lần, 8 vòng, chỉ học trên Train |
 | Seed | 42, 102, 202, 302, 402 (đánh số 0 đến 4 trong báo cáo) |
 
+## Bảng 3.6. Các tệp chương trình chính
+
+[bang_3_6_cac_tep_chuong_trinh_chinh.csv](bang_3_6_cac_tep_chuong_trinh_chinh.csv)
+
+| Tệp trong scripts | Việc làm | Kết quả ghi ra |
+| --- | --- | --- |
+| prepare_datasets.py | Bỏ chú thích, đổi tên, khử trùng, chia tập theo 5 seed | Ba tệp Parquet trong data/processed |
+| run_semgrep_extra.py | Bọc từng hàm MegaVul-Java và Juliet trong lớp giả rồi quét bằng Semgrep | Nhật ký JSON; cờ cảnh báo ghép vào tệp Parquet |
+| run_fair_experiments.py | Tính 18 đặc trưng tĩnh, huấn luyện, khóa ngưỡng, chấm Test | Bảng điểm CSV, xác suất từng hàm (NPZ), mô hình (PT) |
+| run_loco_ablation.py | Giấu lần lượt từng nhóm CWE của OWASP | owasp_loco_unseen_cwe.csv |
+| run_juliet_deshortcut.py | Bỏ chữ ký hàm rồi chấm lại trên Juliet | Hai bảng điểm CSV |
+| analyze_stats_xai.py | Bootstrap, McNemar, che thử token | stats_and_xai_summary.json |
+| report_extra_tables.py | Phân tích ZAP, Recall theo nhóm lỗi, hiệu chuẩn xác suất | Bảng 4.16–4.21 và Hình 4.7 |
+
 ## Bảng 4.1. Cấu hình máy và phiên bản phần mềm
 
 [bang_4_1_cau_hinh_may_va_phien_ban_phan_mem.csv](bang_4_1_cau_hinh_may_va_phien_ban_phan_mem.csv)
@@ -307,6 +321,102 @@ Các bảng dưới đây được trích nguyên văn từ báo cáo Word, số
 | Bỏ sót | MVJ_02682, stroom (CWE-611) | 0,126 | boolean (−0,0524), FUN1 (−0,0398), private (−0,0381) |
 | Đoán đúng an toàn | MVJ_04105 (CWE-400) | 0,076 | “(” (−0,0150), for (−0,0127), “.” (−0,0119) |
 
+## Bảng 4.16. Cảnh báo của OWASP ZAP theo loại
+
+[bang_4_16_canh_bao_cua_owasp_zap_theo_loai.csv](bang_4_16_canh_bao_cua_owasp_zap_theo_loai.csv)
+
+| Loại cảnh báo | Số cảnh báo | Số ca có lỗi | Số ca an toàn |
+| --- | --- | --- | --- |
+| CSP: script-src unsafe-inline | 5.492 | 1.415 | 1.325 |
+| CSP: script-src unsafe-eval | 5.492 | 1.415 | 1.325 |
+| Modern Web Application | 2.741 | 1.415 | 1.325 |
+| Absence of Anti-CSRF Tokens | 2.184 | 1.105 | 1.079 |
+| Information Disclosure - Sensitive Information in URL | 1.112 | 310 | 246 |
+| Authentication Request Identified | 818 | 441 | 377 |
+| Session Management Response Identified | 455 | 201 | 252 |
+| User Controllable HTML Element Attribute (Potential XSS) | 368 | 190 | 178 |
+| Timestamp Disclosure - Unix | 116 | 28 | 15 |
+| Application Error Disclosure | 66 | 20 | 46 |
+| Cookie Poisoning | 34 | 18 | 16 |
+| Cookie Without Secure Flag | 23 | 23 | 0 |
+
+## Bảng 4.17. OWASP ZAP trên 67 ca securecookie, chấm theo đúng mã CWE-614
+
+[bang_4_17_owasp_zap_tren_67_ca_securecookie.csv](bang_4_17_owasp_zap_tren_67_ca_securecookie.csv)
+
+| Nhãn của ca | Phản hồi của ứng dụng | Số ca | ZAP báo CWE-614 | ZAP không báo |
+| --- | --- | --- | --- | --- |
+| Có lỗi | Chạy bình thường | 23 | 23 | 0 |
+| Có lỗi | Có trang lỗi | 13 | 0 | 13 |
+| An toàn | Chạy bình thường | 22 | 0 | 22 |
+| An toàn | Có trang lỗi | 9 | 0 | 9 |
+| Tổng |  | 67 | 23 | 44 |
+
+## Bảng 4.18. Recall theo nhóm lỗi trên MegaVul-Java, gộp 5 tập Test
+
+[bang_4_18_recall_theo_nhom_loi_tren_megavul_java.csv](bang_4_18_recall_theo_nhom_loi_tren_megavul_java.csv)
+
+| Nhóm lỗi | Lượt có lỗi | Hàm khác nhau | Số kho | Semgrep | MLP tĩnh | CNN | CNN+SAST+W2V | FPR, mô hình ghép |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Thực thể XML ngoài (XXE) (CWE-611) | 240 | 124 | 32 | 0,596 | 0,754 | 0,800 | 0,842 | 0,128 |
+| Cross-site scripting (CWE-79) | 239 | 130 | 37 | 0,008 | 0,485 | 0,452 | 0,510 | 0,118 |
+| Duyệt đường dẫn (CWE-22) | 213 | 138 | 39 | 0,033 | 0,587 | 0,516 | 0,592 | 0,277 |
+| SQL injection (CWE-89) | 115 | 95 | 26 | 0,104 | 0,330 | 0,383 | 0,391 | 0,143 |
+| Giải tuần tự hóa không an toàn (CWE-502) | 92 | 65 | 15 | 0,011 | 0,467 | 0,402 | 0,576 | 0,120 |
+| Injection nói chung (CWE-74) | 85 | 38 | 8 | 0,024 | 0,153 | 0,129 | 0,153 | 0,043 |
+| Kiểm tra đầu vào sai (CWE-20) | 58 | 40 | 12 | 0,017 | 0,483 | 0,414 | 0,569 | 0,034 |
+| Lộ thông tin (CWE-200) | 57 | 30 | 9 | 0,000 | 0,123 | 0,246 | 0,263 | 0,069 |
+| Lộ tài nguyên sai phạm vi (CWE-668) | 53 | 33 | 9 | 0,000 | 0,434 | 0,623 | 0,377 | 0,055 |
+| Cạn kiệt tài nguyên (CWE-400) | 50 | 26 | 7 | 0,000 | 0,320 | 0,120 | 0,260 | 0,022 |
+| Phân quyền sai (CWE-863) | 50 | 37 | 10 | 0,000 | 0,300 | 0,340 | 0,380 | 0,108 |
+
+## Bảng 4.19. Hiệu chuẩn Platt trên MegaVul-Java (trung bình 5 seed)
+
+[bang_4_19_hieu_chuan_platt_tren_megavul_java.csv](bang_4_19_hieu_chuan_platt_tren_megavul_java.csv)
+
+| Mô hình | ECE trước | ECE sau | Brier trước | Brier sau | Xác suất TB trước | Xác suất TB sau |
+| --- | --- | --- | --- | --- | --- | --- |
+| CNN+SAST+W2V | 0,128 ± 0,051 | 0,019 ± 0,005 | 0,093 ± 0,013 | 0,061 ± 0,005 | 20,3% | 7,8% |
+| CNN+SAST | 0,120 ± 0,043 | 0,017 ± 0,004 | 0,091 ± 0,025 | 0,061 ± 0,006 | 19,4% | 7,7% |
+| CNN | 0,134 ± 0,036 | 0,014 ± 0,004 | 0,100 ± 0,020 | 0,061 ± 0,005 | 20,9% | 7,8% |
+| BGRU | 0,085 ± 0,030 | 0,013 ± 0,005 | 0,081 ± 0,011 | 0,061 ± 0,006 | 16,0% | 7,6% |
+| MLP tĩnh | 0,100 ± 0,011 | 0,016 ± 0,004 | 0,074 ± 0,006 | 0,060 ± 0,006 | 17,4% | 8,1% |
+| LogReg | 0,113 ± 0,013 | 0,016 ± 0,005 | 0,111 ± 0,008 | 0,062 ± 0,006 | 18,8% | 7,7% |
+
+## Bảng 4.20. F1 của từng seed tại ngưỡng đã khóa, MegaVul-Java
+
+[bang_4_20_f1_tung_seed_tren_megavul_java.csv](bang_4_20_f1_tung_seed_tren_megavul_java.csv)
+
+| Mô hình | Seed 0 | Seed 1 | Seed 2 | Seed 3 | Seed 4 | Trung bình | Độ lệch chuẩn |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CNN+SAST+W2V | 0,3369 | 0,2927 | 0,3590 | 0,3462 | 0,3444 | 0,3358 | 0,0254 |
+| CNN+SAST | 0,3364 | 0,2875 | 0,3532 | 0,3348 | 0,3561 | 0,3336 | 0,0275 |
+| MLP tĩnh | 0,3137 | 0,2807 | 0,3333 | 0,3266 | 0,3501 | 0,3209 | 0,0260 |
+| BGRU | 0,3085 | 0,2561 | 0,3067 | 0,3326 | 0,3602 | 0,3128 | 0,0384 |
+| LSTM | 0,3012 | 0,2810 | 0,3116 | 0,3395 | 0,3504 | 0,3168 | 0,0282 |
+| BLSTM | 0,3192 | 0,2964 | 0,2948 | 0,3224 | 0,3375 | 0,3140 | 0,0182 |
+| CNN | 0,3248 | 0,2863 | 0,3231 | 0,3166 | 0,3364 | 0,3174 | 0,0188 |
+| GRU | 0,3276 | 0,2676 | 0,2709 | 0,3242 | 0,3290 | 0,3039 | 0,0317 |
+| LogReg | 0,2964 | 0,2435 | 0,2910 | 0,3321 | 0,3192 | 0,2964 | 0,0340 |
+| Semgrep | 0,0916 | 0,0447 | 0,2482 | 0,2277 | 0,2489 | 0,1722 | 0,0968 |
+
+## Bảng 4.21. AUROC của từng seed, MegaVul-Java
+
+[bang_4_21_auroc_tung_seed_tren_megavul_java.csv](bang_4_21_auroc_tung_seed_tren_megavul_java.csv)
+
+| Mô hình | Seed 0 | Seed 1 | Seed 2 | Seed 3 | Seed 4 | Trung bình | Độ lệch chuẩn |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CNN+SAST+W2V | 0,7864 | 0,7649 | 0,8024 | 0,7985 | 0,7943 | 0,7893 | 0,0149 |
+| CNN+SAST | 0,7748 | 0,7649 | 0,8003 | 0,7923 | 0,7976 | 0,7860 | 0,0154 |
+| MLP tĩnh | 0,7761 | 0,7693 | 0,8076 | 0,7631 | 0,8078 | 0,7848 | 0,0214 |
+| BGRU | 0,7594 | 0,7395 | 0,7930 | 0,7894 | 0,7922 | 0,7747 | 0,0241 |
+| LSTM | 0,7687 | 0,7289 | 0,7864 | 0,7903 | 0,7883 | 0,7725 | 0,0259 |
+| BLSTM | 0,7562 | 0,7505 | 0,7810 | 0,7890 | 0,7748 | 0,7703 | 0,0164 |
+| CNN | 0,7643 | 0,7503 | 0,7730 | 0,7730 | 0,7784 | 0,7678 | 0,0110 |
+| GRU | 0,7485 | 0,7388 | 0,7632 | 0,7798 | 0,7787 | 0,7618 | 0,0182 |
+| LogReg | 0,7285 | 0,7253 | 0,7673 | 0,7583 | 0,7600 | 0,7479 | 0,0195 |
+| Semgrep | 0,5235 | 0,5101 | 0,5716 | 0,5646 | 0,5718 | 0,5483 | 0,0293 |
+
 ## Bảng 5.1. Nhận định của bài báo gốc và kết quả của đề tài
 
 [bang_5_1_nhan_dinh_cua_bai_bao_goc_va_ket_qua_cua_de_t.csv](bang_5_1_nhan_dinh_cua_bai_bao_goc_va_ket_qua_cua_de_t.csv)
@@ -320,3 +430,29 @@ Các bảng dưới đây được trích nguyên văn từ báo cáo Word, số
 | 6.1.3: khái quát kém | CNN trượt nhóm hash; AUROC từ OWASP sang Juliet còn khoảng 0,5 với LSTM và BGRU | Xác nhận; ghép SAST giúp một phần |
 | 6.1.4: chi phí tính toán | Thời gian huấn luyện trên MegaVul-Java: CNN+SAST+W2V 32,3 giây, BGRU 258,8 giây | Có phương án rẻ hơn trên CPU |
 | 3.3: chuỗi token mất thông tin cấu trúc | Cảnh báo giả ở hàm đã vá; mô hình bỏ qua lệnh bảo vệ | Xác nhận; 18 đặc trưng chưa bù đủ |
+
+## Bảng 5.2. Các phát hiện chính, bằng chứng và mức tin cậy
+
+[bang_5_2_cac_phat_hien_chinh_va_muc_tin_cay.csv](bang_5_2_cac_phat_hien_chinh_va_muc_tin_cay.csv)
+
+| Phát hiện | Bằng chứng | Mức tin cậy |
+| --- | --- | --- |
+| Điểm cao trên OWASP không chuyển sang mã dự án thật | F1 của các mạng học sâu từ 0,960–0,999 còn 0,304–0,336; Recall của Semgrep từ 0,90 còn 0,10 | Cao |
+| Mạng đọc token dựa một phần vào chuỗi hằng | Che chuỗi làm F1 của CNN và BGRU giảm 0,088 so với bản đã đổi tên | Cao |
+| Xác suất gốc cao hơn tần suất lỗi thật, sửa được bằng hiệu chuẩn | ECE từ 0,128 còn 0,019; giảm ở cả sáu mô hình, trên 5 seed | Cao ở vùng xác suất thấp |
+| Mô hình ghép xếp hạng tốt hơn năm mạng của Liang | AUROC cao hơn cả năm mạng ở cả 5 seed; Bootstrap mới chạy trên seed 0 | Vừa, kiểm định mới một seed |
+| Ghép cảnh báo SAST giúp ở nhóm lỗi chưa học | LOCO: F1 trung bình 0,843 so với 0,766 của CNN; không thắng ở từng nhóm | Vừa, mới một lần chia |
+| Juliet để lộ nhãn qua chữ ký hàm | Bỏ chữ ký, AUROC của LSTM và BGRU từ 1,000 còn 0,518 và 0,505 | Vừa, mới một seed |
+| ZAP bỏ sót khi yêu cầu gửi đi làm ứng dụng lỗi | 13 ca CWE-614 bị sót đều trả mã 500; 23 ca chạy bình thường đều được tìm thấy | Vừa, mới một nhóm lỗi |
+| Mô hình chú ý đến lời gọi API nhạy cảm | Che thử ở ca XXE đoán đúng chỉ làm xác suất giảm tối đa 0,0088 | Thấp |
+
+## Bảng 6.1. Phạm vi sử dụng của từng bộ dữ liệu
+
+[bang_6_1_pham_vi_su_dung_cua_tung_bo_du_lieu.csv](bang_6_1_pham_vi_su_dung_cua_tung_bo_du_lieu.csv)
+
+| Bộ dữ liệu | Dùng để trả lời | Không nên dùng để |
+| --- | --- | --- |
+| OWASP Benchmark | Công cụ SAST và mạng học sâu khác nhau thế nào trên một chuẩn có nhãn rõ; mạng phụ thuộc bao nhiêu vào chuỗi hằng | Kết luận về mã dự án thật; phân biệt các mạng sâu, vì hồi quy logistic đã đạt F1 0,9858 |
+| OWASP-Masked | Mô hình còn lại gì khi lối tắt chuỗi hằng bị chặn | Xếp hạng chính thức, vì mỗi seed còn 2–4 ca Test trùng chuỗi với Train hoặc Validation |
+| MegaVul-Java | Mô hình có khái quát được sang dự án chưa gặp không; nên đọc hàm nào trước | Ước lượng khả năng tuyệt đối, vì nhãn lấy từ commit và chưa được rà tay |
+| Juliet Java | Mô hình có bám vào dấu hiệu tắt như chữ ký hàm không | Ước lượng hiệu năng thực tế, vì F1 gần 1 đến phần lớn từ dấu hiệu tắt |
